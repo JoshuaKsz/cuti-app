@@ -1,0 +1,45 @@
+@for (myLeaveRequest of myLeaveRequests; track $index) {
+    <div class="mb-3">
+        <div class="card border-1 shadow-sm rounded-4 h-100">
+            <div class="card-body p-4">
+                <div class="d-flex justify-content-between mb-3">
+                    <div class=" rounded-3 p-3">
+                        <h3>{{ myLeaveRequest.startDate | date:'dd MMM yyyy' }} - {{ myLeaveRequest.endDate | date:'dd MMM yyyy' }}</h3>
+                    </div>
+                    <div>
+                        <div class="rounded-3 border border-2 p-2 text-center mb-2" [ngClass]="myLeaveRequest.status === 1
+                                            ? 'border-success bg-success bg-opacity-10'
+                                            : myLeaveRequest.status === 0
+                                                ? 'border-warning bg-warning bg-opacity-10'
+                                                : myLeaveRequest.status === 2
+                                                    ? 'border-danger bg-danger bg-opacity-10'
+                                                    : '' ">
+                            @if (myLeaveRequest.status === 1) {
+                            <span>
+                                Disetujui
+                            </span>
+                            } @else if (myLeaveRequest.status === 0) {
+                            <span>
+                                Menunggu persetujuan
+                            </span>
+                            } @else if (myLeaveRequest.status === 2) {
+                            <span>
+                                Ditolak
+                            </span>
+                            }
+                        </div>
+
+                        <button class="btn btn-sm btn-danger" *ngIf="myLeaveRequest.status === 0"
+                            (click)="cancel.emit(myLeaveRequest)">
+                            Batalkan
+                        </button>
+                    </div>
+                </div>
+                <h3 class="fw-bold mb-1">{{ myLeaveRequest.reason }}</h3>
+                <p class="text-secondary mb-0 small">
+                    Diajukan: {{ myLeaveRequest.createdAt | date:'dd MMM yyyy' }}
+                </p>
+            </div>
+        </div>
+    </div>
+}

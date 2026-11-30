@@ -1,0 +1,50 @@
+
+<div class="container mt-4">
+
+  <h2>Form Pengajuan Cuti</h2>
+
+  <form (ngSubmit)="saveLeaveRequest()">
+    <div class="mb-3">
+      <label class="form-label">Tanggal Mulai</label>
+      <input
+        type="date"
+        class="form-control"
+        name="StartDate"
+        [(ngModel)] = "leaveRequestForm.startDate"
+        required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Tanggal Selesai</label>
+      <input
+        type="date"
+        class="form-control"
+        name="EndDate"
+        [(ngModel)] = "leaveRequestForm.endDate"
+        required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Alasan Cuti</label>
+      <textarea
+        class="form-control"
+        name="Reason"
+        [(ngModel)] = "leaveRequestForm.reason"
+        rows="4"
+        placeholder="Contoh: acara keluarga di luar kota selama 3 hari ..."
+        required>
+      </textarea>
+    </div>
+
+    <a routerLink="/home">Kembali</a>
+    <button
+      type="submit"
+      class="btn btn-primary"
+      >
+
+        Ajukan Cuti
+    </button>
+
+  </form>
+
+</div>
