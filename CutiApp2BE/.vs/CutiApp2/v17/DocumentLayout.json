@@ -1,0 +1,513 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\controllers\\leaverequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:controllers\\leaverequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\services\\implementations\\leaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:services\\implementations\\leaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\exceptions\\statusexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:exceptions\\statusexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\services\\interfaces\\ileaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:services\\interfaces\\ileaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\dtos\\leaverequest\\managerapprovalresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:dtos\\leaverequest\\managerapprovalresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\data\\cutiapp2dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:data\\cutiapp2dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\dtos\\leaverequest\\leaverequestrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:dtos\\leaverequest\\leaverequestrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\dtos\\leaverequest\\leaverequestresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:dtos\\leaverequest\\leaverequestresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\models\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:models\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\models\\leavebalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:models\\leavebalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\enums\\estatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:enums\\estatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\dtos\\auth\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:dtos\\auth\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\dtos\\auth\\usersummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:dtos\\auth\\usersummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\cutiapp2.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:cutiapp2.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\migrations\\cutiapp2dbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:migrations\\cutiapp2dbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|c:\\users\\adicipta\\source\\repos\\cutiapp2\\enums\\erole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFF644D1-3684-4B50-B1C9-9E56799EE375}|CutiApp2.csproj|solutionrelative:enums\\erole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LeaveService.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Services\\Implementations\\LeaveService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\LeaveService.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Services\\Implementations\\LeaveService.cs",
+              "RelativeToolTip": "Services\\Implementations\\LeaveService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T03:47:11.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ILeaveService.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Services\\Interfaces\\ILeaveService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ILeaveService.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Services\\Interfaces\\ILeaveService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ILeaveService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T03:47:03.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StatusException.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Exceptions\\StatusException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\StatusException.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Exceptions\\StatusException.cs",
+              "RelativeToolTip": "Exceptions\\StatusException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T10:06:12.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:39:26.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Services\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Services\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "Services\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:31:24.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LeaveRequestsController.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Controllers\\LeaveRequestsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LeaveRequestsController.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Controllers\\LeaveRequestsController.cs",
+              "RelativeToolTip": "Controllers\\LeaveRequestsController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwD0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T03:45:39.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:32:26.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:31:36.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManagerApprovalResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\DTOs\\LeaveRequest\\ManagerApprovalResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\LeaveRequest\\ManagerApprovalResponse.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\DTOs\\LeaveRequest\\ManagerApprovalResponse.cs",
+              "RelativeToolTip": "DTOs\\LeaveRequest\\ManagerApprovalResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T09:47:35.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CutiApp2DbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Data\\CutiApp2DbContext.cs",
+              "RelativeDocumentMoniker": "Data\\CutiApp2DbContext.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Data\\CutiApp2DbContext.cs",
+              "RelativeToolTip": "Data\\CutiApp2DbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:13:11.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:30:23.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LeaveRequestRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\DTOs\\LeaveRequest\\LeaveRequestRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\LeaveRequest\\LeaveRequestRequest.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\DTOs\\LeaveRequest\\LeaveRequestRequest.cs",
+              "RelativeToolTip": "DTOs\\LeaveRequest\\LeaveRequestRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T03:49:06.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LeaveRequestResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\DTOs\\LeaveRequest\\LeaveRequestResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\LeaveRequest\\LeaveRequestResponse.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\DTOs\\LeaveRequest\\LeaveRequestResponse.cs",
+              "RelativeToolTip": "DTOs\\LeaveRequest\\LeaveRequestResponse.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAgwBEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T03:49:19.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LeaveRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Models\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "Models\\LeaveRequest.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Models\\LeaveRequest.cs",
+              "RelativeToolTip": "Models\\LeaveRequest.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA0wBkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:12:10.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:10:43.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LeaveBalance.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Models\\LeaveBalance.cs",
+              "RelativeDocumentMoniker": "Models\\LeaveBalance.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Models\\LeaveBalance.cs",
+              "RelativeToolTip": "Models\\LeaveBalance.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T09:26:38.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Repositories\\Repository.cs",
+              "RelativeToolTip": "Repositories\\Repository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA0wBUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:32:36.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Enums\\EStatus.cs",
+              "RelativeDocumentMoniker": "Enums\\EStatus.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Enums\\EStatus.cs",
+              "RelativeToolTip": "Enums\\EStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:11:47.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:14:54.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:21:08.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\DTOs\\Auth\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\DTOs\\Auth\\LoginResponse.cs",
+              "RelativeToolTip": "DTOs\\Auth\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:35:16.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeToolTip": "DTOs\\Auth\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:35:00.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserSummary.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\DTOs\\Auth\\UserSummary.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\UserSummary.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\DTOs\\Auth\\UserSummary.cs",
+              "RelativeToolTip": "DTOs\\Auth\\UserSummary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:35:37.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-26T02:14:14.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-26T02:19:03.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CutiApp2.http",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\CutiApp2.http",
+              "RelativeDocumentMoniker": "CutiApp2.http",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\CutiApp2.http",
+              "RelativeToolTip": "CutiApp2.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-11-26T02:18:56.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CutiApp2DbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Migrations\\CutiApp2DbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\CutiApp2DbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Migrations\\CutiApp2DbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\CutiApp2DbContextModelSnapshot.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:18:40.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-26T02:17:56.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ERole.cs",
+              "DocumentMoniker": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Enums\\ERole.cs",
+              "RelativeDocumentMoniker": "Enums\\ERole.cs",
+              "ToolTip": "C:\\Users\\Adicipta\\source\\repos\\CutiApp2\\Enums\\ERole.cs",
+              "RelativeToolTip": "Enums\\ERole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T02:11:18.425Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
